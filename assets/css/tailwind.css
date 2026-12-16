@@ -505,20 +505,25 @@ h2, h3 { font-weight: 700; }
 }
 
 /* Fluid spacing and readable type across screen sizes. */
-.shell { width: min(100% - clamp(2rem, 6vw, 5rem), 1180px); }
-.section { padding-block: clamp(4.5rem, 7vw, 6.5rem); }
+.shell { width: min(100% - clamp(2.5rem, 9vw, 8rem), 1160px); }
+.section { padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+.work { padding-bottom: 0; }
+.about-grid { border-top: 1px solid var(--line); padding-top: clamp(3.5rem, 7vw, 5.5rem); }
+.about.section { padding-top: clamp(3rem, 5vw, 4rem); }
+.hero-position, .section h2, .workflow-step h3 { text-wrap: balance; }
+.hero-lede, .section p { text-wrap: pretty; }
 .hero-grid {
   min-height: 0;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
   gap: clamp(2.5rem, 5vw, 5rem);
-  padding-block: clamp(4rem, 6vw, 6rem);
+  padding-block: clamp(3.5rem, 5vw, 5rem);
 }
 .hero-copy { min-width: 0; }
 .hero h1 { margin-bottom: clamp(1.1rem, 2vw, 1.6rem); font-size: clamp(4rem, 6.2vw, 5.8rem); }
 .hero-position { max-width: 34rem; margin-bottom: 1.15rem; font-size: clamp(1.65rem, 2.35vw, 2.1rem); }
 .hero-lede { max-width: 34rem; margin-bottom: 1.75rem; font-size: clamp(1.1rem, 1.25vw, 1.2rem); line-height: 1.65; }
 .hero-actions { gap: 1rem 1.75rem; }
-.hero-visual { width: min(100%, 390px); justify-self: end; }
+.hero-visual { width: min(100% - 1rem, 390px); justify-self: end; margin-right: 1rem; }
 .eyebrow, .section-label p, .section-kicker { font-size: .875rem; }
 .work-heading, .about-grid { gap: .85rem; }
 .work-heading { margin-bottom: clamp(2.25rem, 4vw, 3rem); }
@@ -542,31 +547,45 @@ h2, h3 { font-weight: 700; }
   .workflow-layout { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2rem; }
 }
 @media (max-width: 700px) {
-  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; padding-block: 3.25rem 4rem; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-block: 2.5rem 3.5rem; }
+  main .shell { max-width: 34rem; }
+  .hero-actions { gap: 1rem 1.25rem; }
+  .section-heading, .work-heading { margin-bottom: 2rem; }
+  .workflow-step { column-gap: .75rem; }
+  .skills-panel { padding: clamp(1rem, 5vw, 1.75rem); }
   .hero h1 { font-size: clamp(3.35rem, 12vw, 4.75rem); }
   .hero-position { font-size: clamp(1.55rem, 5vw, 1.9rem); }
-  .hero-visual { width: min(100% - 1rem, 390px); justify-self: start; }
+  .hero-visual { width: min(100% - 1rem, 320px); justify-self: center; }
   .portrait-card { aspect-ratio: 4 / 5; }
   .about-columns { grid-template-columns: 1fr; gap: 1.25rem; }
   .workflow-layout { display: flex; flex-direction: column-reverse; gap: 2.5rem; }
   .workflow-list, .skills-panel { width: 100%; }
-  .projects { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
   .hero-lede, .work-heading > div:last-child > p, .about-columns,
   .section-heading > p:not(.section-kicker), .project-copy > p,
   .skills-panel > p:not(.section-kicker), .workflow-step p,
-  .contact-inner > p:not(.section-kicker) { font-size: 1.0625rem; line-height: 1.7; }
+  .contact-inner > p:not(.section-kicker) { font-size: 1rem; line-height: 1.65; }
 }
 
 /* Keep project previews and links aligned across the collection. */
 .projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .projects .project { display: flex; flex-direction: column; }
 .projects .project-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
-.projects .project-copy > p { flex: 1; }
+.projects .project-copy > p { flex: 1; margin-bottom: 1.25rem; }
 .projects .project-image { aspect-ratio: 16 / 10; }
 .projects .project-image img { object-fit: contain; }
-.projects .project-copy > p { margin-bottom: 1.25rem; }
 .project-copy h3 a:hover { color: var(--blue); }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
-@media (max-width: 960px) {
-  .projects { grid-template-columns: 1fr; gap: 3rem; }
+@media (min-width: 701px) and (max-width: 1050px) {
+  .projects { grid-template-columns: 1fr; gap: 2.5rem; }
+  .projects .project { display: grid; grid-template-columns: 42% 1fr; gap: 4%; align-items: start; }
+  .projects .project .project-copy { padding-top: 0; }
+  .projects .project-image { width: 100%; }
+}
+@media (max-width: 700px) {
+  .projects { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+@media (max-width: 380px) {
+  .hero-actions { gap: 1rem; font-size: .9rem; }
+  .hero-actions .button { padding-inline: .8rem; gap: .5rem; }
+  .qr-stage { padding: .85rem; }
 }
