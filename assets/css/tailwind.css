@@ -618,7 +618,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 .hero-visual::before { inset: 0; border: none; background: linear-gradient(140deg,#b3e6d4,#7fc9c9 48%,#6196dd 90%); border-radius: 58% 42% 57% 43% / 66% 44% 56% 34%; transform: rotate(16deg); }
 .portrait-card { position: absolute; inset: -3% 3% 3%; aspect-ratio: auto; border-radius: 48% 52% 55% 45% / 52% 50% 50% 48%; background: transparent; box-shadow: none; }
 .portrait-card img { object-fit: cover; object-position: center top;  }
-.work.section { padding-block: clamp(3rem, 6vw, 5rem); background: white; }
+.work.section {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  background:
+    radial-gradient(ellipse 58% 35% at 8% 32%, rgb(110 166 240 / 10%), transparent),
+    radial-gradient(ellipse 54% 38% at 94% 68%, rgb(92 211 174 / 10%), transparent),
+    white;
+}
 .work-heading h2 { margin: 0; }
 .projects { counter-reset: project; }
 .project { counter-increment: project; }
@@ -723,57 +729,4 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 @media (min-width: 1051px) {
   .projects .project:not(:first-child) { align-self: stretch; }
   .projects .project:not(:first-child) .project-actions { min-height: 1.6rem; }
-}
-
-/* Echo the portrait silhouette at opposite edges of the project grid. */
-.work.section { overflow: clip; }
-.projects .project { position: relative; isolation: isolate; }
-.projects .project:is(:first-child, :last-child)::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  width: 80%;
-  aspect-ratio: 1.24;
-  top: 0;
-  right: -15%;
-  border-radius: 58% 42% 57% 43% / 66% 44% 56% 34%;
-  background: linear-gradient(140deg, #b5efda, #86d1ce 48%, #77a9e7);
-  transform: rotate(16deg);
-  outline: 1px solid #9bcfdc;
-  outline-offset: clamp(7px, 1vw, 16px);
-}
-.projects .project:first-child::before {
-  left: -9%;
-  width: 44%;
-  transform: rotate(-15deg);
-  background: linear-gradient(140deg, #80afe9, #8ed9d4 55%, #c7f4dc);
-}
-@media (max-width: 1050px) {
-  .projects .project:is(:first-child, :last-child)::before {
-    width: 36%;
-    left: -8%;
-    transform: rotate(-12deg);
-  }
-}
-@media (max-width: 700px) {
-  .projects .project:is(:first-child, :last-child)::before {
-    width: 74%;
-    left: -15%;
-  }
-  .projects .project:last-child::before {
-    left: auto;
-    right: -15%;
-    transform: rotate(12deg);
-  }
-}
-
-.work-heading { position: relative; }
-.project-accent { position: absolute; width: 36%; right: -2%; top: 50%; transform: translateY(-50%); pointer-events: none; }
-@media (min-width: 701px) {
-  .work-heading > p { max-width: 63%; }
-}
-@media (max-width: 700px) {
-  .project-accent { width: 36%; top: auto; bottom: 100%; transform: translateY(12%); }
-  .work.section { padding-top: 4.75rem; }
 }
