@@ -6,14 +6,14 @@ import {tmpdir} from 'node:os'
 const source = readFileSync('index.html','utf8')
 const out = mkdtempSync(tmpdir() + '/portfolio-')
 for (const dir of ['assets','images']) symlinkSync(resolve(dir), out+'/'+dir)
-const versions = ['1 · Production & teamwork', '2 · Curiosity & craft']
+const versions = ['1 · Blended draft', '2 · Curiosity & craft']
 let alternate = source
 function replace(pattern,copy) {
   if (!pattern.test(alternate)) throw Error('Missing section '+pattern)
   alternate = alternate.replace(pattern,copy)
 }
 replace(/(<p class="hero-lede">).*?<\/p>/,'$1I build websites and emails at a fundraising agency. Away from work, a question like “How would that sound in Portuguese?” can turn into an app.</p>')
-replace(/Web, email &amp; apps.*?<\/h2><p>.*?<\/p>/,'At work &amp; on my own</p><h2>What I do.</h2><p>I like figuring out how things work, especially when I can make them easier for someone else to use. Sometimes that means a clearer donation page. Sometimes it means building a tool from scratch.</p>')
+replace(/Agency &amp; independent work.*?<\/h2><p>.*?<\/p>/,'At work &amp; on my own</p><h2>What I do.</h2><p>I like figuring out how things work, especially when I can make them easier for someone else to use. Sometimes that means a clearer donation page. Sometimes it means building a tool from scratch.</p>')
 const topics = [
   ['Agency work','Since 2022, I’ve worked with designers and campaign managers to turn fundraising ideas into emails and web pages, from the first layout through launch.'],
   ['Web development','I build pages that adapt to different screens and maintain existing sites. On my freelance site, I designed the path from browsing examples to sending a project brief.'],
@@ -29,7 +29,7 @@ replace(/(<article class="workflow-step reveal"><span>..<\/span><div>).*?(?=<\/d
 if(i!==topics.length) throw Error('Check topic count')
 replace(/(<div class="work-heading reveal">.*?<p>).*?<\/p>/,'$1A way to practice Portuguese, a simpler way to start a project and a shortcut for my team.</p>')
 replace(/(<div class="projects">\s*)(<article[\s\S]*?<\/article>\s*<article[\s\S]*?<\/article>)(\s*)(<article[\s\S]*?<\/article>)/,'$1$4$3$2')
-replace(/<h2>My favorite part.*?<\/h2>/,'<h2>Let me <span>try something.</span></h2>')
+replace(/<h2>About <span>me..*?<\/h2>/,'<h2>Let me <span>try something.</span></h2>')
 replace(/(<div class="about-stories reveal">)\s*(?:<p>.*?<\/p>\s*){3}/,`$1
           <p>I can spend a whole evening figuring out one small part of an idea.</p>
           <p>I started learning Brazilian Portuguese to talk with someone I love. I’d write down sentences I wanted to say, then wonder how they’d sound out loud. That was the part I wanted to build first.</p>
