@@ -738,7 +738,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   top: 0;
   right: -15%;
   border-radius: 58% 42% 57% 43% / 66% 44% 56% 34%;
-  background: linear-gradient(140deg, #c6f4df, #a7dfdc 48%, #96bff1);
+  background: linear-gradient(140deg, #b5efda, #86d1ce 48%, #77a9e7);
   transform: rotate(16deg);
   outline: 1px solid #9bcfdc;
   outline-offset: clamp(7px, 1vw, 16px);
@@ -747,7 +747,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   left: -9%;
   width: 44%;
   transform: rotate(-15deg);
-  background: linear-gradient(140deg, #a7d0f8, #afe8e0 55%, #d6f5db);
+  background: linear-gradient(140deg, #80afe9, #8ed9d4 55%, #c7f4dc);
 }
 @media (max-width: 1050px) {
   .projects .project:is(:first-child, :last-child)::before {
@@ -766,4 +766,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
     right: -15%;
     transform: rotate(12deg);
   }
+}
+
+.work-heading { position: relative; }
+.project-accent { position: absolute; width: 36%; right: -2%; top: 50%; transform: translateY(-50%); pointer-events: none; }
+@media (min-width: 701px) {
+  .work-heading > p { max-width: 63%; }
+}
+@media (max-width: 700px) {
+  .project-accent { width: 36%; top: auto; bottom: 100%; transform: translateY(12%); }
+  .work.section { padding-top: 4.75rem; }
 }

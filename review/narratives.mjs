@@ -27,7 +27,7 @@ replace(/(<article class="workflow-step reveal"><span>..<\/span><div>).*?(?=<\/d
   return start+'<h3>'+title+'</h3><p>'+body+'</p>'
 })
 if(i!==topics.length) throw Error('Check topic count')
-replace(/(<div class="work-heading reveal">.*?<p>).*?<\/p>/,'$1A way to practice Portuguese, a simpler way to start a project and a shortcut for my team.</p>')
+replace(/(<div class="work-heading reveal">[\s\S]*?<p>).*?<\/p>/,'$1A way to practice Portuguese, a simpler way to start a project and a shortcut for my team.</p>')
 replace(/(<div class="projects">\s*)(<article[\s\S]*?<\/article>\s*<article[\s\S]*?<\/article>)(\s*)(<article[\s\S]*?<\/article>)/,'$1$4$3$2')
 replace(/<h2>A bit <span>about me\.<\/span><\/h2>/,'<h2>Let me <span>try something.</span></h2>')
 replace(/(<div class="about-stories reveal">)\s*(?:<p>.*?<\/p>\s*){3}/,`$1
