@@ -724,3 +724,46 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   .projects .project:not(:first-child) { align-self: stretch; }
   .projects .project:not(:first-child) .project-actions { min-height: 1.6rem; }
 }
+
+/* Echo the portrait silhouette at opposite edges of the project grid. */
+.work.section { overflow: clip; }
+.projects .project { position: relative; isolation: isolate; }
+.projects .project:is(:first-child, :last-child)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 80%;
+  aspect-ratio: 1.24;
+  top: 0;
+  right: -15%;
+  border-radius: 58% 42% 57% 43% / 66% 44% 56% 34%;
+  background: linear-gradient(140deg, #c6f4df, #a7dfdc 48%, #96bff1);
+  transform: rotate(16deg);
+  outline: 1px solid #9bcfdc;
+  outline-offset: clamp(7px, 1vw, 16px);
+}
+.projects .project:first-child::before {
+  left: -9%;
+  width: 44%;
+  transform: rotate(-15deg);
+  background: linear-gradient(140deg, #a7d0f8, #afe8e0 55%, #d6f5db);
+}
+@media (max-width: 1050px) {
+  .projects .project:is(:first-child, :last-child)::before {
+    width: 36%;
+    left: -8%;
+    transform: rotate(-12deg);
+  }
+}
+@media (max-width: 700px) {
+  .projects .project:is(:first-child, :last-child)::before {
+    width: 74%;
+    left: -15%;
+  }
+  .projects .project:last-child::before {
+    left: auto;
+    right: -15%;
+    transform: rotate(12deg);
+  }
+}
