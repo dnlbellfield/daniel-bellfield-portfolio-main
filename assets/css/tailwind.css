@@ -622,7 +622,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   padding-block: clamp(3rem, 6vw, 5rem);
   background:
     radial-gradient(ellipse 58% 35% at 8% 32%, rgb(110 166 240 / 10%), transparent),
-    radial-gradient(ellipse 54% 38% at 94% 68%, rgb(92 211 174 / 10%), transparent),
+    radial-gradient(ellipse 62% 39% at 94% 17%, rgb(89 230 174 / 25%), transparent),
+    radial-gradient(ellipse 56% 38% at 90% 72%, rgb(92 211 174 / 18%), transparent),
     white;
 }
 .work-heading h2 { margin: 0; }
