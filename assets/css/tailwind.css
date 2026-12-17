@@ -310,7 +310,7 @@ body { background: var(--paper); }
 .services { background: #e7f0fa; }
 .workflow-step { transition: transform .25s ease, border-color .25s ease; }
 .workflow-step > span { background: #d1e1f8; color: #174aa8; transition: background .25s ease, color .25s ease, transform .25s ease; }
-.workflow-step:hover { transform: translateX(4px); border-color: #8cacdc; }
+.workflow-step:hover { border-color: #8cacdc; }
 .workflow-step:hover > span { background: var(--blue); color: white; transform: scale(1.06); }
 .skill-group h4 { color: #536781; }
 .project-image { transition: box-shadow .3s ease, transform .3s ease; }
@@ -320,7 +320,7 @@ a.project-image:hover, a.project-image:focus-visible { box-shadow: 0 5px 15px rg
 .contact { background: #dceafa; }
 .contact .section-kicker, .contact-inner > p.section-kicker { color: #194aa8; }
 .contact-inner > p:not(.section-kicker) { color: #3d516c; }
-.will-reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.will-reveal { opacity: 0; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease; }
 .will-reveal.is-visible { opacity: 1; transform: translateY(0); }
 @media (max-width: 640px) {
   .hero-visual::before { inset: 1rem -.65rem -1rem 1rem; }
@@ -675,7 +675,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   .projects a.project-image img, .projects .image-arrow { transition: transform .8s var(--ease); }
   .projects a.project-image:hover img { transform: scale(1.015); }
   .projects a.project-image:hover .image-arrow { transform: translate(1px,-1px); }
-  .work .project.will-reveal, .about .will-reveal { transition: transform .85s var(--ease), opacity .65s ease; }
+  .work .project.will-reveal, .about .will-reveal { transition: transform .55s var(--ease), opacity .45s ease; }
 }
 @media (prefers-reduced-motion: reduce) {
   .projects a.project-image:hover :is(img,.image-arrow) { transform: none; }
@@ -708,4 +708,19 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 @media (min-width:1051px) {
   .projects .project:first-child { align-items: start; }
   .project:first-child .project-copy { margin-top: 1rem; }
+}
+.work-heading > p { margin: .45rem 0 0; font-size: clamp(1rem,1.4vw,1.18rem); color: var(--muted); }
+.skills-panel [hidden] { display: none; }
+.tool-toggle { width: 100%; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 1.1rem; }
+.tool-toggle::after { content: "+"; color: var(--blue); font-size: 1.4rem; }
+.tool-toggle[aria-expanded="true"]::after { content: "−"; }
+.tool-toggle[aria-expanded="true"] { margin-bottom: 1rem; }
+.services.section { background: linear-gradient(#f3f8fc, #e9f1fa 24%, #e9f1fa 76%, white); }
+@media (prefers-reduced-motion: reduce) {
+  .workflow-step:hover > span { transform: none; }
+  .hero *, .projects *, .workflow-step, .workflow-step > span { transition: none; }
+}
+@media (min-width: 1051px) {
+  .projects .project:not(:first-child) { align-self: stretch; }
+  .projects .project:not(:first-child) .project-actions { min-height: 1.6rem; }
 }

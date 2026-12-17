@@ -16,17 +16,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=stories-1">
+  <link rel="stylesheet" href="/assets/css/style.css?v=flow-2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell nav-wrap">
       <a class="wordmark" href="#home" aria-label="Daniel Bellfield, home"><strong>Daniel Bellfield</strong></a>
-      <nav class="desktop-nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#services">What I do</a></nav>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#services">What I do</a><a href="#work">Projects</a><a href="#about">About</a></nav>
       <a class="nav-contact" href="mailto:dnlbellfield@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-button><span class="sr-only">Open menu</span><span></span><span></span></button>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav hidden><a href="#work">Work</a><a href="#about">About</a><a href="#services">What I do</a><a href="mailto:dnlbellfield@gmail.com">Email Daniel</a></nav>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav hidden><a href="#services">What I do</a><a href="#work">Projects</a><a href="#about">About</a><a href="mailto:dnlbellfield@gmail.com">Email Daniel</a></nav>
     </div>
   </header>
 
@@ -46,8 +46,8 @@
         <div class="hero-copy reveal">
           <p class="eyebrow"><span></span> Web &amp; email developer</p>
           <h1><span>Daniel</span> <span>Bellfield.</span></h1>
-          <p class="hero-lede">I’ve spent the past four years building websites and emails with agency teams. On my own time, I like making small tools and learning as I go.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="#services">What I do <span aria-hidden="true">↓</span></a></div>
+          <p class="hero-lede">Since 2022, I’ve worked with designers and marketers to build websites and emails for fundraising campaigns.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#services">What I do <span aria-hidden="true">↓</span></a><a class="text-link" href="#work">View projects <span aria-hidden="true">↓</span></a></div>
         </div>
         <div class="hero-visual reveal reveal-delay">
 
@@ -56,28 +56,36 @@
       </div>
     </section>
 
+    <section class="services section" id="services">
+      <div class="shell">
+        <div class="section-heading reveal"><p class="section-kicker">Agency work</p><h2>What I do.</h2><p>When someone clicks “Donate,” I want the form to work on their phone and the confirmation to reach their inbox. My job is to make those pieces work together.</p></div>
+        <div class="workflow-layout">
+          <aside class="skills-panel reveal" aria-label="Skills and tools">
+            <h3>Skills &amp; tools</h3>
+            <button class="tool-toggle" hidden aria-expanded="false" aria-controls="tool-list">Skills &amp; tools</button>
+            <div id="tool-list">
+            <div class="skill-group"><h4>Front-end development</h4><ul class="skill-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Tailwind CSS</li><li>WordPress / CMS</li></ul></div>
+            <div class="skill-group"><h4>Email development</h4><ul class="skill-tags"><li>Responsive HTML email</li><li>Email templates</li><li>AMPscript</li><li>Dynamic personalization</li><li>Litmus</li><li>Email on Acid</li></ul></div>
+            <div class="skill-group"><h4>Platforms &amp; development</h4><ul class="skill-tags"><li>Salesforce Marketing Cloud</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>CRM / ESP workflows</li><li>Git / GitHub</li></ul></div>
+            <div class="skill-group"><h4>Testing &amp; workflow</h4><ul class="skill-tags"><li>Cross-client email testing</li><li>QA &amp; debugging</li><li>Forms &amp; integrations</li><li>GA4</li><li>Documentation</li><li>Workflow improvements</li></ul></div>
+            </div>
+          </aside>
+          <div class="workflow-list">
+            <article class="workflow-step reveal"><span>01</span><div><h3>Web development</h3><p>I turn designs into responsive landing pages and donation forms. I also work on existing sites built with WordPress, PHP, and Laravel.</p></div></article>
+            <article class="workflow-step reveal"><span>02</span><div><h3>Email development</h3><p>I code reusable HTML emails and use AMPscript to tailor the content to each recipient.</p></div></article>
+            <article class="workflow-step reveal"><span>03</span><div><h3>Campaign implementation</h3><p>I connect forms, subscriber data, and automated emails in Salesforce Marketing Cloud so the right message follows a signup.</p></div></article>
+            <article class="workflow-step reveal"><span>04</span><div><h3>Testing &amp; troubleshooting</h3><p>I check the layout in Outlook and Gmail, test links, and make sure the copy still reads naturally when a name or other detail is missing.</p></div></article>
+            <article class="workflow-step reveal"><span>05</span><div><h3>Tools &amp; workflow improvements</h3><p>I build small tools for tasks we repeat across campaigns, like generating QR codes for new links.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="work section" id="work">
       <div class="shell">
-        <div class="work-heading reveal"><h2>Selected work<span>.</span></h2></div>
+        <div class="work-heading reveal"><h2>Selected projects<span>.</span></h2><p>One for my freelance work, one for my team, and one for someone I love.</p></div>
         <div class="projects">
-          <article class="project reveal">
-            <a class="project-image" href="https://fala-br.netlify.app/" target="_blank" rel="noopener" aria-label="Visit Fala!">
-              <img src="/images/fala.webp" alt="Fala! welcome screen overlooking Rio’s coastline" width="1440" height="900" loading="lazy">
-              <span class="image-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="project-copy">
-              <div class="project-meta"><span>Language learning app</span></div>
-              <h3><a href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Fala!</a></h3>
-              <p>I built Fala! to practice Brazilian Portuguese with someone I love. You can put a sentence together, hear it spoken, and practice the words with flashcards.</p>
-              <div class="project-skills">Google Cloud voices · Interactive lessons</div>
-              <div class="project-actions"><a class="text-link" href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Try Fala! <span aria-hidden="true">↗</span></a></div>
-              <details class="build-story">
-                <summary>Behind the build</summary>
-                <dl><dt>The question</dt><dd>How could I practice the conversations I wanted to have, one sentence at a time?</dd><dt>The build</dt><dd>I paired a sentence builder with Google Cloud voices so learners can listen to the phrase they just assembled. Flashcards give them a way to revisit individual words.</dd><dt>A personal touch</dt><dd>The illustrated skyline of Rio changes from morning to night. I wanted coming back to practice to feel a little like returning to a familiar place.</dd></dl>
-              </details>
-            </div>
-          </article>
-          <article class="project reveal"><a class="project-image" href="https://getemailclarity.com/" target="_blank" rel="noopener" aria-label="Visit EmailClarity"><img src="/images/emailclarity-home.webp" width="1440" height="900" alt="EmailClarity homepage with a storefront and an open envelope" loading="lazy"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-copy"><div class="project-meta"><span>Freelance website</span></div><h3><a href="https://getemailclarity.com/" target="_blank" rel="noopener">EmailClarity</a></h3><p>I designed and built my freelance website so small business owners can compare services, see examples, and send a project brief directly to me.</p>
+          <article class="project reveal"><a class="project-image" href="https://getemailclarity.com/" target="_blank" rel="noopener" aria-label="Visit EmailClarity"><img src="/images/emailclarity-home.webp" width="1440" height="900" alt="EmailClarity homepage with a storefront and an open envelope" loading="lazy"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-copy"><div class="project-meta"><span>Freelance website</span></div><h3><a href="https://getemailclarity.com/" target="_blank" rel="noopener">EmailClarity</a></h3><p>I started EmailClarity so small businesses could work with me directly. I designed the site around the questions people ask before a project starts, from what’s possible to how to get in touch.</p>
               <div class="project-skills">Web design · Front-end development · Forms</div>
               <div class="project-actions"><a class="text-link" href="https://getemailclarity.com/" target="_blank" rel="noopener">Visit EmailClarity <span aria-hidden="true">↗</span></a></div>
               <details class="build-story">
@@ -95,6 +103,23 @@
               </details>
             </div>
           </article>
+          <article class="project reveal">
+            <a class="project-image" href="https://fala-br.netlify.app/" target="_blank" rel="noopener" aria-label="Visit Fala!">
+              <img src="/images/fala.webp" alt="Fala! welcome screen overlooking Rio’s coastline" width="1440" height="900" loading="lazy">
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-copy">
+              <div class="project-meta"><span>Language learning app</span></div>
+              <h3><a href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Fala!</a></h3>
+              <p>Fala! lets you build a sentence in Brazilian Portuguese, listen to it, and revisit individual words with flashcards.</p>
+              <div class="project-skills">Google Cloud voices · Interactive lessons</div>
+              <div class="project-actions"><a class="text-link" href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Try Fala! <span aria-hidden="true">↗</span></a></div>
+              <details class="build-story">
+                <summary>Behind the build</summary>
+                <dl><dt>The question</dt><dd>How could I practice the conversations I wanted to have, one sentence at a time?</dd><dt>The build</dt><dd>I paired a sentence builder with Google Cloud voices so learners can listen to the phrase they just assembled. Flashcards give them a way to revisit individual words.</dd><dt>A personal touch</dt><dd>The illustrated sky over Rio changes from morning to night. It’s a small detail I added to make practice feel different throughout the day.</dd></dl>
+              </details>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -106,34 +131,10 @@
           <h2>A little <span>about me.</span></h2>
         </div>
         <div class="about-stories reveal">
-          <p>Curiosity is usually where my projects begin.</p>
-          <p>Sometimes I’m trying to figure out why an email looks different in Outlook. Other times I’m learning how to say something in Portuguese or wondering whether I can save my team a few steps on a task we do every day.</p>
-          <p>In my agency work, I team up with designers and marketers on fundraising campaigns, landing pages, and emails. I like following the whole journey, from the first click to the confirmation that lands in someone’s inbox.</p>
+          <p>I like learning by making things.</p>
+          <p>I started learning Brazilian Portuguese so I could speak it with someone I love. I was curious how the sentences I’d written down would sound out loud, so I started experimenting with Google Cloud voices. That became Fala!</p>
+          <p>I bring that same curiosity to work. I enjoy sitting down with a designer to figure out how a layout should adapt to a phone, or asking a teammate to walk me through a task they’ve done a hundred times.</p>
           <div class="profile-links"><a class="text-link" href="https://www.linkedin.com/in/danielbellfield-dev" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/dnlbellfield" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="services section" id="services">
-      <div class="shell">
-        <div class="section-heading reveal"><p class="section-kicker">Experience &amp; capabilities</p><h2>What I do.</h2><p>I build and test the pages, emails, and automations behind digital campaigns.</p></div>
-        <div class="workflow-layout">
-          <aside class="skills-panel reveal" aria-label="Skills and tools">
-            <p class="section-kicker">Skills &amp; tools</p>
-            <h3>The tools behind the work.</h3>
-            <p>A mix of technical skills and practical production experience.</p>
-            <div class="skill-group"><h4>Front-end development</h4><ul class="skill-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Tailwind CSS</li><li>WordPress / CMS</li></ul></div>
-            <div class="skill-group"><h4>Email development</h4><ul class="skill-tags"><li>Responsive HTML email</li><li>Email templates</li><li>AMPscript</li><li>Dynamic personalization</li><li>Litmus</li><li>Email on Acid</li></ul></div>
-            <div class="skill-group"><h4>Platforms &amp; development</h4><ul class="skill-tags"><li>Salesforce Marketing Cloud</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>CRM / ESP workflows</li><li>Git / GitHub</li></ul></div>
-            <div class="skill-group"><h4>Testing &amp; workflow</h4><ul class="skill-tags"><li>Cross-client email testing</li><li>QA &amp; debugging</li><li>Forms &amp; integrations</li><li>GA4</li><li>Documentation</li><li>Workflow improvements</li></ul></div>
-          </aside>
-          <div class="workflow-list">
-            <article class="workflow-step reveal"><span>01</span><div><h3>Web development</h3><p>I build and update responsive websites, landing pages, forms, and other web experiences. My work ranges from front-end implementation to PHP and Laravel projects.</p></div></article>
-            <article class="workflow-step reveal"><span>02</span><div><h3>Email development</h3><p>I develop responsive HTML emails, work with templates and dynamic content, and troubleshoot rendering issues across email clients, including Outlook and Gmail.</p></div></article>
-            <article class="workflow-step reveal"><span>03</span><div><h3>Campaign implementation</h3><p>I work with marketing platforms to help set up and prepare digital campaigns, including personalization, data extensions, forms, links, and automations.</p></div></article>
-            <article class="workflow-step reveal"><span>04</span><div><h3>Testing &amp; troubleshooting</h3><p>I test layouts, functionality, links, and email rendering to catch issues before launch. I also troubleshoot existing code and platform-related problems when something isn’t working as expected.</p></div></article>
-            <article class="workflow-step reveal"><span>05</span><div><h3>Tools &amp; workflow improvements</h3><p>I enjoy finding ways to make repetitive work simpler, whether that’s building a small internal tool, improving a process, or creating something reusable for future projects.</p></div></article>
-          </div>
         </div>
       </div>
     </section>
@@ -174,6 +175,21 @@
     });
     hero.addEventListener('pointerleave', reset);
     motion.addEventListener('change', reset);
+
+    const toolToggle = document.querySelector('.tool-toggle');
+    const toolList = document.getElementById('tool-list');
+    const compact = matchMedia('(max-width: 700px)');
+    function updateTools() {
+      toolToggle.hidden = !compact.matches;
+      toolToggle.previousElementSibling.hidden = compact.matches;
+      toolList.hidden = compact.matches && toolToggle.getAttribute('aria-expanded') === 'false';
+    }
+    toolToggle.addEventListener('click', () => {
+      toolToggle.setAttribute('aria-expanded', String(toolList.hidden));
+      updateTools();
+    });
+    compact.addEventListener('change', updateTools);
+    updateTools();
 
     const button = document.querySelector('[data-menu-button]');
     const mobileNav = document.querySelector('[data-mobile-nav]');
