@@ -22,7 +22,7 @@ const topics = [
   ['Internal tools','I pay attention to the little tasks that come up on every project. One of those tasks, creating QR codes, led to a tool that replaced a paid service for my team.']
 ]
 let i=0
-replace(/(<article class="workflow-step reveal"><span>..<\/span><div>).*?(?=<\/div>)/g,(_,start)=>{
+replace(/(<article class="workflow-step reveal"><span>..<\/span><div>).*?(?=<\/div>)/gs,(_,start)=>{
   const [title,body]=topics[i++]
   return start+'<h3>'+title+'</h3><p>'+body+'</p>'
 })
