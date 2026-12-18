@@ -1,0 +1,67 @@
+body:not(.menu-open){overflow-x:clip}
+#about{--signal:#8ff4d2;--position:0;background:radial-gradient(ellipse at 0 45%,#10394a,transparent 62%),#071d2c}
+#about .about-grid{display:grid;grid-template-columns:39% 1fr;gap:8%;align-items:start}
+#about .about-intro{position:sticky;top:7rem}
+#about h2,.milestone,.readout span,.controls span,.scale{font:600 .8rem/1.4 monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);margin:0}
+#about h2{display:flex;gap:1rem;align-items:center;color:white}
+#about h2:after{content:"";height:1px;background:#ffffff36;flex:1}
+.readout{margin:3rem 0 2rem}
+.readout strong{display:block;font-size:clamp(4rem,10.7vw,10rem);line-height:1.1;letter-spacing:-.085em;color:white}
+.scale{display:flex;justify-content:space-between;position:relative;letter-spacing:0}
+.scale:before,.scale:after{content:"";position:absolute;top:0;height:20px;left:0;right:0;background:repeating-linear-gradient(90deg,#67808a 0 1px,transparent 1px 2.5%);pointer-events:none}
+.scale:after{background:repeating-linear-gradient(90deg,var(--signal) 0 2px,transparent 2px 2.5%);clip-path:inset(0 calc(100% - 100% * var(--position) - 2px) 0 0)}
+.scale a{padding:32px 0 10px;color:#b5cad3;text-decoration:none}
+.scale a:hover,.scale a[aria-current],#about .text-link{color:var(--signal)}
+.scale a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;scroll-margin-top:8rem;border-left:1px solid #406070;padding:0 0 4.5rem 3rem}
+.timeline li:last-child{padding-bottom:0;border-color:transparent}
+.timeline li:before{content:"";position:absolute;left:-6px;top:.35rem;width:11px;height:11px;background:#133548;border:2px solid #76939b;transform:rotate(45deg)}
+.timeline .current:before{background:var(--signal);border-color:var(--signal);box-shadow:0 0 0 6px #8ff4d226,0 0 24px #8ff4d285}
+.timeline h3{font-size:clamp(2rem,3.4vw,3.8rem);line-height:1.08;letter-spacing:-.05em;margin:1rem 0 1.5rem;text-wrap:balance}
+.timeline p{line-height:1.75;color:#d3e3ec;font-size:1.05rem}
+.timeline p:last-child{margin-bottom:0}
+#about.deck{--signal:#114add;background:#eff2f6;color:#102036}
+.deck .about-grid{background:linear-gradient(90deg,transparent 46%,#10203620 46% calc(46% + 1px),transparent 0)}
+#about.deck h2,.deck .timeline h3,.deck .scale a:not([aria-current]),.deck .timeline p{color:#102036}
+#about.deck h2:after{background:#10203635}
+.deck .readout strong{color:var(--signal);font-style:italic;padding-right:.15em}
+.deck .readout{margin:1.7rem 0}
+.deck .scale:before,.deck .scale:after{height:3px;background:#c3cfdd}
+.deck .scale:after{background:var(--signal)}
+.deck .scale a{padding-top:15px}
+.deck .timeline li{border:none;padding:0 0 0 2.5rem}
+.deck .timeline li:before{display:none}
+.deck .timeline h3{font-size:clamp(2.3rem,4.1vw,4.2rem)}
+.controls:not([hidden]){display:flex;align-items:center;gap:1rem;margin-top:1.7rem}
+.controls button{height:48px;width:48px;border-radius:50%;background:#114add;color:white;font-size:1.6rem;cursor:pointer}
+.controls button:disabled{opacity:.3;cursor:default}
+@media(prefers-reduced-motion:no-preference){
+ .deck .current{animation:enter .35s ease-out}
+ .deck .scale:after{transition:clip-path .35s}
+ @keyframes enter{from{opacity:.3;transform:translateY(12px)}}
+}
+@media(max-width:800px){
+ #about .about-grid{grid-template-columns:1fr;gap:2rem;background:none}
+ #about .about-intro{position:static}
+ .readout{margin:1rem 0}
+ .readout strong{font-size:5rem}
+ .timeline li{padding-left:1.5rem;padding-bottom:3rem}
+ .deck .timeline li{padding:0}
+ .scale{font-size:.74rem}
+ .deck .readout,.deck .profile-links{display:none}
+ .deck .scale{margin-top:1.5rem}
+ .deck .controls{margin-top:.6rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#about.deck{overflow-anchor:none}
+@media(max-width:800px){
+ #about .about-intro{position:sticky;top:4.9rem;z-index:2;background:#0a2535;padding:.8rem 0}
+ #about.deck .about-intro{background:#eff2f6}
+ #about .readout,#about .about-intro .profile-links{display:none}
+ #about .scale{margin-top:.75rem}
+ #about .timeline li{scroll-margin-top:13rem}
+ #about.deck .controls{position:absolute;right:0;top:0;margin:0;background:#eff2f6}
+ #about.deck .scale{margin-top:1.5rem}
+ #about.deck .about-intro{padding-top:1rem}
+}
