@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css?v=projects-8">
   <link rel="stylesheet" href="/assets/css/timeline.css?v=2">
-  <link rel="stylesheet" href="/assets/css/portfolio.css?v=previews-2">
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=nav-3">
   <script defer src="/assets/js/timeline.js?v=3"></script>
 </head>
 <body>
@@ -299,10 +299,26 @@
 
     const button = document.querySelector('[data-menu-button]');
     const mobileNav = document.querySelector('[data-mobile-nav]');
-    const setMenu = (open) => { button.setAttribute('aria-expanded', String(open)); mobileNav.hidden = !open; document.body.classList.toggle('menu-open', open); };
-    button?.addEventListener('click', () => setMenu(button.getAttribute('aria-expanded') !== 'true'));
-    mobileNav?.addEventListener('click', (event) => { if (event.target.closest('a')) setMenu(false); });
-    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') setMenu(false); });
+    function setMenu(open) {
+      button.setAttribute('aria-expanded', String(open));
+      button.querySelector('.sr-only').textContent = open ? 'Close menu' : 'Open menu';
+      mobileNav.hidden = !open;
+      document.body.classList.toggle('menu-open', open);
+    }
+    button.addEventListener('click', () => setMenu(mobileNav.hidden));
+    document.addEventListener('click', event => {
+      if (!mobileNav.hidden && !button.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !mobileNav.hidden) {
+        setMenu(false);
+        button.focus();
+      }
+    });
+    document.addEventListener('focusin', event => {
+      if (!mobileNav.hidden && !mobileNav.contains(event.target) && event.target !== button) setMenu(false);
+    });
+    matchMedia('(max-width: 900px)').addEventListener('change', () => setMenu(false));
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const observer = new IntersectionObserver((entries, instance) => {
         entries.forEach((entry) => {

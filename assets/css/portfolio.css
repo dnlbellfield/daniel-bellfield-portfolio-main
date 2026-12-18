@@ -15,15 +15,19 @@
   line-height:1.7;
   margin:0;
 }
+#services .workflow-list::before {content:none}
 #services .workflow-step { padding-bottom:2.5rem; }
+#services .workflow-step:not(:last-child)::before {
+  content:"";position:absolute;left:1.17rem;top:1.17rem;height:100%;width:1px;background:#b9cce4;
+}
 #services .workflow-step:last-child { padding-bottom:0; }
 #services .workflow-step>span { background:#e0ecff; color:#244890; box-shadow:0 0 0 5px #f5f9ff; }
 #services .workflow-step:hover>span { background:var(--blue);color:white; }
 #about.linear {
-  background:radial-gradient(ellipse 60% 35% at 4% 24%,#deebff99,transparent),
+  background:radial-gradient(ellipse 60% 23% at 4% 24%,#deebff99,transparent),
     linear-gradient(#fff,#f4f9ff 18%,#f7fbfe 65%,#f1fff8 98%);
   color:#082b42;
-  padding-block:clamp(3rem,6vw,5rem);
+  padding-block:clamp(2rem,3vw,3rem) clamp(3rem,6vw,5rem);
 }
 #about.linear .about-grid { display:block; }
 #about.linear .about-intro { position:static;background:none;padding:0;margin:0 0 clamp(2.5rem,5vw,4.5rem); }
@@ -86,7 +90,7 @@
 
 /* Work first, then the skills behind it. */
 #work {background:linear-gradient(#f8fbfc,white 12%,white 89%,#f3f8fe)}
-#services {background:linear-gradient(#f3f8fe,#e9f2fc 45%,white)}
+#services {background:linear-gradient(#f3f8fe,#e9f2fc 45%,white);padding-bottom:clamp(2rem,3vw,3rem)}
 #work .work-heading>p:last-child {max-width:43rem}
 #work .project-actions {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 #work .project:first-child h3 {font-size:clamp(2rem,3.1vw,3rem)}
@@ -132,3 +136,4 @@
   #work a.project-image:hover img {transform:scale(1.022)}
   #work a.project-image:hover {box-shadow:0 10px 26px rgb(8 43 66 / 10%)}
 }
+.site-header .mobile-nav a {font-family:inherit}
