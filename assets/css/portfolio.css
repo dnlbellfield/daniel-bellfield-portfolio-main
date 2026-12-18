@@ -137,3 +137,13 @@
   #work a.project-image:hover {box-shadow:0 10px 26px rgb(8 43 66 / 10%)}
 }
 .site-header .mobile-nav a {font-family:inherit}
+
+#contact .contact-inner > p:not(.section-kicker) { margin-bottom:0; }
+#contact .profile-links { margin-top:2rem; }
+@media (prefers-reduced-motion:no-preference) {
+  #contact > svg { animation:contact-drift 16s ease-in-out infinite alternate; }
+  @keyframes contact-drift {
+    from { transform:translateY(-1%) rotate(-1deg); }
+    to { transform:translateY(3%) rotate(2deg); }
+  }
+}
