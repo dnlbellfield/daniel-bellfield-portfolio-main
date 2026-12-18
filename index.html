@@ -61,7 +61,7 @@
 
     <section class="work section" id="work">
       <div class="shell">
-        <div class="work-heading reveal"><p class="section-kicker">In practice</p><h2>Selected projects<span>.</span></h2><p>I wanted a way to practice Portuguese out loud, so I built Fala! Here’s how it works, along with a few other projects I’ve built for my business and my team.</p></div>
+        <div class="work-heading reveal"><p class="section-kicker">In practice</p><h2>Selected projects<span>.</span></h2><p>A few things I’ve built for my team, my freelance business and my own Portuguese practice.</p></div>
         <div class="projects">
           <article class="project reveal">
             <a class="project-image fala-preview" href="https://fala-br.netlify.app/" target="_blank" rel="noopener" aria-label="Visit Fala!">
@@ -70,12 +70,15 @@
             <div class="project-copy">
               <div class="project-meta"><span>Language learning app</span></div>
               <h3><a href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Fala!</a></h3>
-              <p>Put together a sentence in Brazilian Portuguese, listen to it, then use flashcards to practice the words you want to remember.</p>
-              <div class="project-skills">Speech playback · Interactive lessons</div>
+              <p>Fala! lets you build a sentence in Brazilian Portuguese, listen to it and review individual words with flashcards.</p>
+              <div class="project-skills">Interaction design · Audio playback</div>
               <div class="project-actions"><a class="text-link" href="https://fala-br.netlify.app/" target="_blank" rel="noopener">Try Fala! <span aria-hidden="true">↗</span></a></div>
               <details class="build-story">
                 <summary>Behind the build</summary>
-                <dl><dt>How I practice</dt><dd>I listen to the whole sentence first. If a word trips me up, I can go back to it on a flashcard.</dd><dt>A favorite detail</dt><dd>The sky over Rio changes with the time of day.</dd></dl>
+                <dl>
+                  <dt>The idea</dt><dd>I was curious. Could I build a language app I’d actually enjoy using to practice Portuguese? I figured I’d learn a lot about app development along the way.</dd>
+                  <dt>How I built it</dt><dd>Part of the fun was figuring out how to make a sentence I’d just put together play back in Portuguese. I also saved practice history in the browser so I could pick up where I left off.</dd>
+                </dl>
               </details>
             </div>
           </article>
@@ -86,34 +89,43 @@
             <div class="project-copy">
               <div class="project-meta"><span>Email automation demo</span></div>
               <h3><a href="https://email-clarity-webinar-demo.netlify.app/" target="_blank" rel="noopener">Commonlight Studio</a></h3>
-              <p>The workshop is fictional. The emails are real. I built a signup flow that confirms your address, then sends workshop details, a reminder and a prep note over about 15 minutes.</p>
-              <div class="project-skills">Landing page · HTML email · Automation</div>
+              <p>I built a working email campaign for a fictional workshop. You can preview all four emails or sign up to receive them over about 15 minutes.</p>
+              <div class="project-skills">HTML email · Email automation</div>
               <div class="project-actions">
                 <a class="text-link" href="https://email-clarity-webinar-demo.netlify.app/email-previews" target="_blank" rel="noopener">Preview all four emails ↗</a>
                 <a class="text-link" href="https://email-clarity-webinar-demo.netlify.app/" target="_blank" rel="noopener">Try the signup ↗</a>
               </div>
               <details class="build-story">
                 <summary>Behind the build</summary>
-                <dl><dt>What triggers the series?</dt><dd>Submitting the form sends a confirmation link. Clicking that link starts the three scheduled messages. You can also preview every email without sharing your address.</dd>
-                <dt>How it fits together</dt><dd><a class="text-link" href="https://email-clarity-webinar-demo.netlify.app/case-study" target="_blank" rel="noopener">Read the campaign case study ↗</a></dd></dl>
+                <dl>
+                  <dt>The idea</dt><dd>I wanted people to see what happens after they submit a signup form, including when each email arrives and why.</dd>
+                  <dt>How I built it</dt><dd>I connected the form to Brevo through a Netlify Function. Confirming your address triggers three emails with the workshop details, a reminder and a short prep exercise.</dd>
+                </dl>
+                <a class="text-link" href="https://email-clarity-webinar-demo.netlify.app/case-study" target="_blank" rel="noopener">Read the campaign case study ↗</a>
               </details>
             </div>
           </article>
-          <article class="project reveal"><a class="project-image" href="https://getemailclarity.com/" target="_blank" rel="noopener" aria-label="Visit Email Clarity"><img src="/images/emailclarity-home.webp" width="1440" height="900" alt="Email Clarity homepage with a storefront and an open envelope" loading="lazy"></a><div class="project-copy"><div class="project-meta"><span>Freelance website</span></div><h3><a href="https://getemailclarity.com/" target="_blank" rel="noopener">Email Clarity</a></h3><p>I designed my freelance site for people who know what they want their website to do but aren’t sure what to ask a developer for.</p>
-              <div class="project-skills">Web design · Front-end development · Forms</div>
+          <article class="project reveal"><a class="project-image" href="https://getemailclarity.com/" target="_blank" rel="noopener" aria-label="Visit Email Clarity"><img src="/images/emailclarity-home.webp" width="1440" height="900" alt="Email Clarity homepage with a storefront and an open envelope" loading="lazy"></a><div class="project-copy"><div class="project-meta"><span>Freelance website</span></div><h3><a href="https://getemailclarity.com/" target="_blank" rel="noopener">Email Clarity</a></h3><p>I designed my freelance site to help small business owners describe what they need and send me a short project brief.</p>
+              <div class="project-skills">Web design · Form integration</div>
               <div class="project-actions"><a class="text-link" href="https://getemailclarity.com/" target="_blank" rel="noopener">Visit Email Clarity <span aria-hidden="true">↗</span></a></div>
               <details class="build-story">
                 <summary>Behind the build</summary>
-                <dl><dt>Where to start</dt><dd>I grouped examples by what someone needs help with, like getting an inquiry from a website form to the right inbox.</dd><dt>Before we talk</dt><dd>The inquiry form gives me a short project brief so we can spend our first conversation on the details.</dd></dl>
+                <dl>
+                  <dt>The idea</dt><dd>It’s easier to say “Our inquiries keep going to the wrong inbox” than to name the service that would fix it. I organized the site around problems like that.</dd>
+                  <dt>How I built it</dt><dd>I set up the form to send me a structured brief with the sender’s address in the Reply-To field. I can respond directly from my inbox.</dd>
+                </dl>
               </details>
             </div>
           </article>
-          <article class="project reveal"><div class="project-image qr-stage" aria-hidden="true"><div class="qr-window"><div class="qr-window-bar"><span></span><span></span><span></span></div><div class="qr-window-body"><div class="qr-window-copy"><span>WORKFLOW TOOL</span><strong>QR Code<br>Generator</strong><div class="qr-input"></div><div class="qr-button"></div></div><div class="qr-art"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div><div class="project-copy"><div class="project-meta"><span>Production tool</span></div><h3>QR Code Generator</h3><p>We were paying for a QR code service that limited how many codes we could make. I built a replacement, and we dropped the subscription.</p>
-              <div class="project-skills">Internal tooling · Workflow automation</div>
+          <article class="project reveal"><div class="project-image qr-stage" aria-hidden="true"><div class="qr-window"><div class="qr-window-bar"><span></span><span></span><span></span></div><div class="qr-window-body"><div class="qr-window-copy"><span>WORKFLOW TOOL</span><strong>QR Code<br>Generator</strong><div class="qr-input"></div><div class="qr-button"></div></div><div class="qr-art"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div><div class="project-copy"><div class="project-meta"><span>Production tool</span></div><h3>QR Code Generator</h3><p>I built a QR code generator for my team so we could drop a paid subscription and make as many codes as we needed.</p>
+              <div class="project-skills">Internal tools · Workflow automation</div>
               <div class="project-actions"><span class="quiet-label">Internal use only</span></div>
               <details class="build-story">
                 <summary>Behind the build</summary>
-                <dl><dt>How it works</dt><dd>A teammate pastes in a link and gets a QR code. We can make as many as we need.</dd><dt>About the preview</dt><dd>The team uses the tool internally, so I made an illustration for this page.</dd></dl>
+                <dl>
+                  <dt>The idea</dt><dd>Our old service capped the number of codes we could create. For most of our work, we only needed to turn a link into a QR code.</dd>
+                  <dt>How I built it</dt><dd>I kept the interface to a single input. A teammate pastes in a URL and gets a code back. The preview here is an illustration of the internal tool.</dd>
+                </dl>
               </details>
             </div>
           </article>
@@ -124,12 +136,15 @@
             <div class="project-copy">
               <div class="project-meta"><span>Archived web app</span></div>
               <h3>Portfolio-Up</h3>
-              <p>I built a portfolio builder for people who wanted a personal website without writing code. A guided form turned their work history, skills and photos into a mobile-friendly site.</p>
-              <div class="project-skills">Laravel · PHP · Database-backed profiles</div>
+              <p>Portfolio-Up let people turn their work history, skills and photos into a mobile-friendly website without writing code.</p>
+              <div class="project-skills">Full-stack development · Database design</div>
               <div class="project-actions"><a class="text-link" href="/images/_0_port.avif" data-archive>View archived homepage ＋</a></div>
               <details class="build-story">
                 <summary>Behind the build</summary>
-                <dl><dt>From form to website</dt><dd>I built the form, handled image uploads and stored each profile in a database. Laravel used that data to generate the pages. The service is offline now.</dd></dl>
+                <dl>
+                  <dt>The idea</dt><dd>I wanted someone who already had a résumé and a few work samples to be able to put together a portfolio without designing a page from scratch.</dd>
+                  <dt>How I built it</dt><dd>I built a guided form in Laravel, handled image uploads and stored profiles in a database. A shared template generated each person’s site from their profile.</dd>
+                </dl>
               </details>
             </div>
           </article>
