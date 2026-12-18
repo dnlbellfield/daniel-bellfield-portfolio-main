@@ -1,4 +1,5 @@
 /* Shared editorial rhythm */
+main { --timeline-join:#f2f7fd; }
 #services, #work, #about.linear { --blue:#305cbd; --blue-dark:#244890; }
 #work .work-heading { gap:1rem; }
 #work .work-heading .section-kicker { margin:0; color:var(--blue-dark); }
@@ -25,13 +26,13 @@
 #services .workflow-step:hover>span { background:var(--blue);color:white; }
 #about.linear {
   background:radial-gradient(ellipse 60% 23% at 4% 24%,#deebff99,transparent),
-    linear-gradient(#fff,#f4f9ff 18%,#f7fbfe 65%,#f1fff8 98%);
+    linear-gradient(var(--timeline-join) 2%,#f4f9ff 18%,#f7fbfe 65%,#f1fff8 98%);
   color:#082b42;
   padding-block:clamp(2rem,3vw,3rem) clamp(3rem,6vw,5rem);
 }
 #about.linear .about-grid { display:block; }
-#about.linear .about-intro { position:static;background:none;padding:0;margin:0 0 clamp(2.5rem,5vw,4.5rem); }
-#about.linear .section-kicker { color:var(--blue-dark);margin:0 0 1rem; }
+#about.linear .about-intro { position:static;background:none;padding:0;margin:0 0 clamp(2rem,3.5vw,3rem); }
+#about.linear .section-kicker { font-family:inherit;font-size:.875rem;font-weight:700;line-height:1.4;letter-spacing:.08em;color:var(--blue-dark);margin:0 0 1rem; }
 #about.linear h2 {
   display:block;
   font-family:inherit;font-weight:700;font-size:clamp(2.25rem,3.5vw,3.5rem);line-height:1.12;
@@ -90,7 +91,7 @@
 
 /* Work first, then the skills behind it. */
 #work {background:linear-gradient(#f8fbfc,white 12%,white 89%,#f3f8fe)}
-#services {background:linear-gradient(#f3f8fe,#e9f2fc 45%,white);padding-bottom:clamp(2rem,3vw,3rem)}
+#services {background:linear-gradient(#f3f8fe,#e9f2fc 45%,var(--timeline-join) 98%);padding-bottom:clamp(2rem,3vw,3rem)}
 #work .work-heading>p:last-child {max-width:43rem}
 #work .project-actions {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 #work .project:first-child h3 {font-size:clamp(2rem,3.1vw,3rem)}
