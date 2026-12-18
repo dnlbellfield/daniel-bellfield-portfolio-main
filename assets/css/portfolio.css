@@ -100,3 +100,35 @@
 #contact>svg {position:absolute;right:-4%;top:-20%;width:50%;opacity:.22;mask-image:linear-gradient(90deg,transparent,black);pointer-events:none}
 #contact .contact-inner {position:relative}
 @media(max-width:760px){#contact>svg{top:auto;bottom:-2rem;width:65%;opacity:.14}}
+
+/* Keep the artwork clear and let the action links carry the arrows. */
+#work a.project-image {
+  border:0;
+  background:transparent;
+  isolation:isolate;
+  border-radius:clamp(.9rem,1.5vw,1.25rem);
+}
+#work a.project-image img {
+  display:block;
+  object-fit:cover;
+  transform:none;
+}
+#work .fala-preview img {
+  /* Exclude the white gutter in the 1440px source without stretching it. */
+  width:101.4%;
+  max-width:none;
+}
+#work a.project-image:not(.fala-preview)::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  box-shadow:inset 0 0 0 1px rgb(8 43 66 / 8%);
+  pointer-events:none;
+}
+#work a.project-image:focus-visible {outline:3px solid #305cbd;outline-offset:4px}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  #work a.project-image img {transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+  #work a.project-image:hover img {transform:scale(1.022)}
+  #work a.project-image:hover {box-shadow:0 10px 26px rgb(8 43 66 / 10%)}
+}
